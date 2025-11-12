@@ -1,0 +1,44 @@
+.feedback-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.feedback-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1f2937; /* dark gray */
+}
+
+.no-feedback {
+  text-align: center;
+  color: #9ca3af; /* light gray */
+  font-style: italic;
+}
+
+.feedback-card {
+  background-color: #f3f4f6; /* light gray card */
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.feedback-card:hover {
+  transform: translateY(-3px);
+}
+
+.feedback-card h3 {
+  margin: 0 0 5px 0;
+  color: #111827; /* almost black */
+}
+
+.feedback-card p {
+  margin: 0 0 10px 0;
+  color: #374151; /* gray */
+}
+
+.feedback-card small {
+  color: #6b7280; /* darker gray */
+}

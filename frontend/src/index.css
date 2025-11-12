@@ -1,0 +1,4 @@
+/* Minimal CSS */
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f8fafc; color:#111827 }
+.container { padding: 1rem; max-width: 1100px; margin: 0 auto; }
+a { text-decoration: none; }
